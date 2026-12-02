@@ -1,0 +1,22 @@
+'use strict';
+window.PMR_CONFIG = Object.freeze({
+  appVersion: '0.1.0',
+  spreadsheetId: '1g22JKXqCCTKvGer8cBrUOUbLl1XBnkQH--kKBb5w6QI',
+  gasUrl: 'https://script.google.com/macros/s/AKfycbyNdO4ZOul3RQGldGpFmvsWHE6OvfmOZU05wF1jcuyv2USn_xERVDQvM5PD_IIDap0lpQ/exec',
+  defaultMode: 'pilot',
+  blocksPerPhase: 2,
+  fullTrialsPerBlock: 120,
+  pilotTrialsPerBlock: 8,
+  probeFraction: 0.30,
+  singletonFraction: 0.50,
+  blankMs: 500,
+  fixationMs: 1000,
+  searchDeadlineMs: 2000,
+  searchTimeoutNoticeMs: 500,
+  arrayBeforeProbeMs: 200,
+  letterProbeMs: 100,
+  restMs: 60000,
+  practiceSearchTrials: 30,
+  practiceMixedTrials: 30,
+  practiceFeedback: false,
+});
