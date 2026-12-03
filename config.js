@@ -15,7 +15,7 @@ window.PMR_CONFIG = Object.freeze({
   searchTimeoutNoticeMs: 500,
   arrayBeforeProbeMs: 200,
   letterProbeMs: 100,
-  restMs: 60000,
+  restMs: 30000,
   practiceSearchTrials: 30,
   practiceMixedTrials: 30,
   practiceFeedback: false,
