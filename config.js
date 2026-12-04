@@ -17,6 +17,6 @@ window.PMR_CONFIG = Object.freeze({
   letterProbeMs: 100,
   restMs: 30000,
   practiceSearchTrials: 30,
-  practiceMixedTrials: 30,
+  practiceMixedTrials: 120,
   practiceFeedback: false,
 });
