@@ -2,7 +2,7 @@
 window.PMR_CONFIG = Object.freeze({
   appVersion: '0.2.0',
   spreadsheetId: '',
-  gasUrl: '',
+  gasUrl: 'https://script.google.com/macros/s/AKfycbxH9lfk1ltwDab6oLgpVq801hbGRqd65Mmcmm23_N_XtArYS-LvvE3lk0zjQgwcOlcj/exec',
   defaultMode: 'pilot',
   blocksPerPhase: 2,
   fullTrialsPerBlock: 80,
