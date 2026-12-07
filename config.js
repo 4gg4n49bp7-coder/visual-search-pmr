@@ -1,11 +1,11 @@
 'use strict';
 window.PMR_CONFIG = Object.freeze({
-  appVersion: '0.1.0',
-  spreadsheetId: '1g22JKXqCCTKvGer8cBrUOUbLl1XBnkQH--kKBb5w6QI',
-  gasUrl: 'https://script.google.com/macros/s/AKfycbyNdO4ZOul3RQGldGpFmvsWHE6OvfmOZU05wF1jcuyv2USn_xERVDQvM5PD_IIDap0lpQ/exec',
+  appVersion: '0.2.0',
+  spreadsheetId: '',
+  gasUrl: '',
   defaultMode: 'pilot',
   blocksPerPhase: 2,
-  fullTrialsPerBlock: 120,
+  fullTrialsPerBlock: 80,
   pilotTrialsPerBlock: 8,
   probeFraction: 0.30,
   singletonFraction: 0.50,
@@ -17,6 +17,6 @@ window.PMR_CONFIG = Object.freeze({
   letterProbeMs: 100,
   restMs: 30000,
   practiceSearchTrials: 30,
-  practiceMixedTrials: 120,
+  practiceMixedTrials: 80,
   practiceFeedback: false,
 });
